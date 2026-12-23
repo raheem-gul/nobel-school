@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Nobel Public School</title>
+<meta name="claude:search" content="Website for The Nobel Public School, a K–12 school. Visitors read about the school, browse academics by stage, see campus facilities and upcoming events, and send an admission enquiry. Navy and gold design with a serif headline. Similar to a school or college homepage.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fa;--surface:#fff;--ink:#12203b;--muted:#51607a;--navy:#14284b;--gold:#b6862c;--gold-soft:#f1e3bf;--line:#d9dfea;--on-navy:#f4f6fa;
+--serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--surface:#16213a;--ink:#e8ecf5;--muted:#a3afc6;--navy:#0a1120;--gold:#d9a94a;--gold-soft:#3a3320;--line:#2a3857;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--surface:#16213a;--ink:#e8ecf5;--muted:#a3afc6;--navy:#0a1120;--gold:#d9a94a;--gold-soft:#3a3320;--line:#2a3857;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0 0 .5em;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem)}
+.lead{color:var(--muted);font-size:1.1rem}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:var(--on-navy)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-weight:700}
+.crest{width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:1.1rem}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+.menu{display:none;background:none;border:1px solid #fff5;color:inherit;border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer}
+@media(max-width:780px){.menu{display:block}
+nav{position:absolute;left:0;right:0;top:64px;background:var(--navy);display:none;border-top:1px solid #fff2}
+nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 20px 16px}nav a{display:block;padding:12px 0}}
+/* hero */
+.hero{background:var(--navy);color:var(--on-navy);padding:80px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.3rem,6.5vw,4.3rem);letter-spacing:-.01em;margin-bottom:.35em}
+.hero p{color:#c9d3e6;font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 64px}
+.btn{display:inline-block;padding:13px 22px;border-radius:4px;text-decoration:none;font-weight:600;border:2px solid var(--gold);cursor:pointer;font:600 1rem var(--sans)}
+.btn.gold{background:var(--gold);color:#14284b}
+.btn.ghost{background:none;color:inherit}
+.btn:hover{filter:brightness(1.08)}
+.notice{background:var(--surface);color:var(--ink);border-top:6px solid var(--gold);padding:24px;margin-bottom:0;border-radius:4px 4px 0 0}
+.notice h3{font-size:1.15rem}
+.notice ul{margin:0;padding:0;list-style:none}
+.notice li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.notice li:last-child{border:0}
+.notice time{color:var(--gold);font-weight:600;white-space:nowrap}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:48px}.btns{margin-bottom:36px}}
+/* facts strip */
+.facts{background:var(--gold-soft);padding:28px 0}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.facts b{display:block;font:700 1.9rem var(--serif);color:var(--ink)}
+.facts span{color:var(--muted);font-size:.95rem}
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:780px){.two{grid-template-columns:1fr;gap:24px}}
+.values{list-style:none;margin:0;padding:0;border-left:3px solid var(--gold)}
+.values li{padding:6px 0 14px 20px}
+.values strong{display:block;font-family:var(--serif)}
+/* academics */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tabs button{font:600 .98rem var(--sans);padding:10px 18px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.panel{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);padding:28px;border-radius:4px}
+.panel[hidden]{display:none}
+.panel ul{margin:0;padding-left:1.1em;columns:2;column-gap:32px}
+@media(max-width:600px){.panel ul{columns:1}}
+.panel li{margin-bottom:6px}
+/* campus */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px}
+.item{background:var(--surface);border:1px solid var(--line);padding:22px;border-radius:4px}
+.item h3{font-size:1.1rem}
+.item p{color:var(--muted);margin:0}
+.ico{font-size:1.6rem;display:block;margin-bottom:8px}
+/* events */
+.events{display:grid;gap:12px;margin-top:24px}
+.ev{display:grid;grid-template-columns:84px 1fr;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.ev .d{background:var(--navy);color:var(--on-navy);text-align:center;padding:14px 6px;font-family:var(--serif)}
+.ev .d b{display:block;font-size:1.7rem;line-height:1}
+.ev .t{padding:14px 18px}
+.ev .t strong{display:block}
+.ev .t span{color:var(--muted);font-size:.95rem}
+/* admissions */
+.admit{background:var(--navy);color:var(--on-navy)}
+.admit .lead{color:#c9d3e6}
+form{background:var(--surface);color:var(--ink);padding:28px;border-radius:4px;border-top:6px solid var(--gold)}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:11px 12px;font:400 1rem var(--sans);border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+.err{color:#b3261e;font-size:.88rem;font-weight:400;display:block;min-height:1.2em}
+@media(prefers-color-scheme:dark){.err{color:#ff9a92}}
+#ok{display:none;margin-top:16px;padding:14px;background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:4px}
+/* footer */
+footer{background:var(--navy);color:#c9d3e6;padding:48px 0 32px;border-top:1px solid #fff2}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+footer h3{color:var(--on-navy);font-size:1.05rem}
+footer p{margin:0 0 6px}
+.copy{text-align:center;margin-top:32px;font-size:.88rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="The Nobel Public School, home"><span class="crest" aria-hidden="true">N</span>The Nobel Public School</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#campus">Campus</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Curious minds. Steady character.</h1>
+      <p>The Nobel Public School teaches children from nursery to Grade 12 to ask better questions, work with care, and act with integrity.</p>
+      <div class="btns">
+        <a class="btn gold" href="#admissions">Apply for admission</a>
+        <a class="btn ghost" href="#academics">Explore academics</a>
+      </div>
+    </div>
+    <aside class="notice" aria-label="Notice board">
+      <h3>Notice board</h3>
+      <ul>
+        <li><span>Admissions open for 2027–28</span><time>Now</time></li>
+        <li><span>Open house for parents</span><time>10 Jan</time></li>
+        <li><span>Annual science fair</span><time>14 Feb</time></li>
+        <li><span>Entrance assessment, Grades 1–8</span><time>1 Mar</time></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>1:22</b><span>Teacher to student ratio</span></div>
+    <div><b>Nursery–12</b><span>Grades offered</span></div>
+    <div><b>40+</b><span>Clubs and societies</span></div>
+    <div><b>96%</b><span>Graduates placed in higher education</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>A school built around how children learn</h2>
+      <p class="lead">We keep classes small, lessons practical, and expectations high.</p>
+      <p>Every student is known by name. Teachers track progress through the year and meet families each term, so problems are caught early and strengths are built on.</p>
+      <p>Beyond the classroom, students lead assemblies, run community projects, and represent the school in sport and the arts.</p>
+    </div>
+    <ul class="values">
+      <li><strong>Inquiry</strong>We reward good questions as much as right answers.</li>
+      <li><strong>Integrity</strong>We expect honesty in work, in games and in conversation.</li>
+      <li><strong>Service</strong>Every student takes part in a community project each year.</li>
+      <li><strong>Resilience</strong>We teach students to try again, calmly and with a plan.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="academics" style="background:var(--surface)">
+  <div class="wrap">
+    <h2>Academics by stage</h2>
+    <p class="lead">Choose a stage to see what students study.</p>
+    <div class="tabs" role="tablist" aria-label="School stages">
+      <button role="tab" id="t0" aria-selected="true" aria-controls="p0">Early years</button>
+      <button role="tab" id="t1" aria-selected="false" aria-controls="p1">Primary</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="p2">Middle</button>
+      <button role="tab" id="t3" aria-selected="false" aria-controls="p3">Senior</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+      <h3>Nursery to Kindergarten</h3>
+      <p>Play-based learning that builds language, number sense and confidence.</p>
+      <ul><li>Phonics and storytelling</li><li>Counting and shapes</li><li>Art, music and movement</li><li>Outdoor and sensory play</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <h3>Grades 1 to 5</h3>
+      <p>Strong foundations in reading, writing and maths, with hands-on projects.</p>
+      <ul><li>English and a second language</li><li>Mathematics</li><li>Environmental science</li><li>Computer basics</li><li>Library hour</li><li>Sport and swimming</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <h3>Grades 6 to 8</h3>
+      <p>Subject teachers, lab work and the first independent research projects.</p>
+      <ul><li>Physics, chemistry and biology</li><li>Algebra and geometry</li><li>History and geography</li><li>Coding and robotics</li><li>Debate and drama</li><li>Languages</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <h3>Grades 9 to 12</h3>
+      <p>Streams in Science, Commerce and Humanities, with career guidance from Grade 9.</p>
+      <ul><li>Board exam preparation</li><li>Weekly mentor sessions</li><li>Internships and field visits</li><li>Entrance test coaching</li><li>College counselling</li><li>Leadership programme</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="campus">
+  <div class="wrap">
+    <h2>Campus and facilities</h2>
+    <p class="lead">Spaces designed for study, play and quiet reading.</p>
+    <div class="grid">
+      <div class="item"><span class="ico" aria-hidden="true">🔬</span><h3>Science labs</h3><p>Separate physics, chemistry and biology labs with a student-to-bench ratio of two.</p></div>
+      <div class="item"><span class="ico" aria-hidden="true">📚</span><h3>Library</h3><p>Over 15,000 books, a quiet study hall and a digital reading corner.</p></div>
+      <div class="item"><span class="ico" aria-hidden="true">💻</span><h3>Computer and robotics lab</h3><p>Coding, electronics and 3D printing from Grade 3 onwards.</p></div>
+      <div class="item"><span class="ico" aria-hidden="true">⚽</span><h3>Sports ground</h3><p>Football, cricket, athletics track, basketball and a swimming pool.</p></div>
+      <div class="item"><span class="ico" aria-hidden="true">🎨</span><h3>Arts studio</h3><p>Painting, pottery, music rooms and a 400-seat auditorium.</p></div>
+      <div class="item"><span class="ico" aria-hidden="true">🚌</span><h3>Safe transport</h3><p>GPS-tracked buses with a trained attendant on every route.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="events" style="background:var(--surface)">
+  <div class="wrap">
+    <h2>Upcoming events</h2>
+    <div class="events">
+      <div class="ev"><div class="d"><b>10</b>Jan</div><div class="t"><strong>Open house for parents</strong><span>Meet teachers and tour the campus, 10 am to 1 pm.</span></div></div>
+      <div class="ev"><div class="d"><b>14</b>Feb</div><div class="t"><strong>Annual science fair</strong><span>Student projects from Grades 3 to 12 on display.</span></div></div>
+      <div class="ev"><div class="d"><b>01</b>Mar</div><div class="t"><strong>Entrance assessment</strong><span>For new admissions to Grades 1 to 8.</span></div></div>
+      <div class="ev"><div class="d"><b>22</b>Mar</div><div class="t"><strong>Sports day</strong><span>House competitions and family relay.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="admissions" class="admit">
+  <div class="wrap two">
+    <div>
+      <h2>Admissions for 2027–28</h2>
+      <p class="lead">Send an enquiry and our office will call you within two working days.</p>
+      <p>What to expect: a campus visit, a friendly interaction with your child, and a decision within a week.</p>
+      <p>Bring the child’s birth certificate, previous report card and two photographs to the visit.</p>
+    </div>
+    <form id="enq" novalidate>
+      <div class="row">
+        <label>Parent’s name<input id="pn" name="pn" autocomplete="name" required><span class="err"></span></label>
+        <label>Phone<input id="ph" name="ph" type="tel" inputmode="tel" autocomplete="tel" required><span class="err"></span></label>
+      </div>
+      <div class="row">
+        <label>Child’s name<input id="cn" name="cn" required><span class="err"></span></label>
+        <label>Grade applying for
+          <select id="gr" required>
+            <option value="">Select grade</option>
+            <option>Nursery / KG</option><option>Grade 1–5</option><option>Grade 6–8</option><option>Grade 9–12</option>
+          </select><span class="err"></span></label>
+      </div>
+      <label>Email<input id="em" type="email" autocomplete="email" required><span class="err"></span></label>
+      <label>Message (optional)<textarea id="ms" rows="3"></textarea></label>
+      <button class="btn gold" type="submit">Send enquiry</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Visit us</h2>
+    <p class="lead">Campus tours run Monday to Saturday, 9 am to 3 pm. Please call ahead.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>The Nobel Public School</h3><p>Nursery to Grade 12. Affiliated to the central board of secondary education.</p></div>
+    <div><h3>Contact</h3><p>12 Scholars’ Avenue, Education Park</p><p>Phone: +00 123 456 7890</p><p>Email: office@nobelpublicschool.example</p></div>
+    <div><h3>Office hours</h3><p>Monday to Friday: 8 am to 4 pm</p><p>Saturday: 8 am to 12 noon</p></div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> The Nobel Public School. All rights reserved.</p>
+  <p class="copy" style="margin-top:8px">Created by Saad Habib, student of DIT, Second Semester 2026</p>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var nav=document.getElementById('nav'),btn=document.getElementById('menu');
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function show(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',i===j);document.getElementById('p'+j).hidden=i!==j})}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i)});
+    t.addEventListener('keydown',function(e){
+      var n=e.key==='ArrowRight'?(i+1)%4:e.key==='ArrowLeft'?(i+3)%4:-1;
+      if(n>-1){show(n);tabs[n].focus()}
+    });
+  });
+
+  var f=document.getElementById('enq'),ok=document.getElementById('ok');
+  function setErr(id,msg){var el=document.getElementById(id);el.parentNode.querySelector('.err').textContent=msg;return !msg}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim()};
+    var good=[
+      setErr('pn',v('pn')?'':'Enter the parent’s name.'),
+      setErr('cn',v('cn')?'':'Enter the child’s name.'),
+      setErr('ph',/^[+\d][\d\s-]{6,}$/.test(v('ph'))?'':'Enter a valid phone number.'),
+      setErr('gr',v('gr')?'':'Select a grade.'),
+      setErr('em',/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('em'))?'':'Enter a valid email address.')
+    ].every(Boolean);
+    if(!good){ok.style.display='none';return}
+    ok.textContent='Thank you, '+v('pn')+'. We have noted your enquiry for '+v('cn')+' and will call you within two working days.';
+    ok.style.display='block';f.reset();
+  });
+})();
+</script>
+</body>
+</html>
